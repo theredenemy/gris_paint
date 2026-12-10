@@ -42,7 +42,7 @@ jobs:
         cd pyinstaller
         pip install .
     - name: Install UPX
-      uses: crazy-max/ghaction-upx@v4.0.0
+      uses: crazy-max/ghaction-upx@v4.1.0
       with:
         install-only: true
     - name: Build executable (Windows)
